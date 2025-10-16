@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">proyecto B dashboard</string>
+    <string name="dashboard_monitor">Dashboard Monitor</string>
+    <string name="cero">0</string>
+    <string name="estado_normal">Estado: Normal</string>
+    <string name="reiniciar_cliente">Reiniciar Cliente</string>
+</resources>

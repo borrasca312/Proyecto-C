@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "596728892817",
+    "firebase_url": "https://contador-de-productos-default-rtdb.firebaseio.com",
+    "project_id": "contador-de-productos",
+    "storage_bucket": "contador-de-productos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596728892817:android:62ec6b436b319f4fd11e30",
+        "android_client_info": {
+          "package_name": "com.miempresa.cliente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz57b1i2joKTo2IZE5DzF4iutGvxsgOAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596728892817:android:38e194a249c89c03d11e30",
+        "android_client_info": {
+          "package_name": "com.miempresa.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz57b1i2joKTo2IZE5DzF4iutGvxsgOAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

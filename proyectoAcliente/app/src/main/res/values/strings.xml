@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">proyecto A cliente</string>
+    <string name="incrementar_contador">Incrementar contador</string>
+    <string name="_14">14</string>
+    <string name="simulador_sensor_cliente">Simulador Sensor · Cliente</string>
+    <string name="contador">Contador</string>
+    <string name="cero">0</string>
+    <string name="ultimo_envio">Último envio: —</string>
+    <string name="incrementar">Incrementar</string>
+    <string name="enviar_ahora">Enviar ahora</string>
+    <string name="simulacion_sensor_proximidad">Simulación Sensor de Proximidad</string>
+
+    <string name="prox_on">Prox ON</string>
+    <string name="prox_off">Prox OFF</string>
+    <string name="trigger_proximidad">Trigger Proximidad</string>
+    <string name="estado_inactivo">Estado: Inactivo</string>
+    <string name="estado_conectado">Estado: conectado</string>
+    <string name="alcance_alerta">Alcance de alerta en Dashboard: 10</string>
+    <string name="incrementar_y_enviar">Incrementar y Enviar</string>
+    <string name="simulador_sensor_cliente_titulo">Simulador Sensor Cliente</string>
+</resources>

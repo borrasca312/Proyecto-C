@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient_futurista"
+    tools:context=".MainActivity"
+    android:padding="24dp">
+
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/simulador_sensor_cliente_titulo"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFD60A"
+        android:letterSpacing="0.05"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:fontFamily="@font/roboto_mono_bold"/>
+
+    <!-- Contador -->
+    <TextView
+        android:id="@+id/txtContador"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cero"
+        android:textSize="120sp"
+        android:textStyle="bold"
+        android:textColor="#FFD60A"
+        android:fontFamily="@font/orbitron_bold"
+        android:shadowColor="#99FFD60A"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="25"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintBottom_toTopOf="@id/btnIncrementar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.45"/>
+
+    <!-- Botón --><Button
+        android:id="@+id/btnIncrementar"
+        android:layout_width="0dp"
+        android:layout_height="65dp"
+        android:layout_marginBottom="32dp"
+        android:text="@string/incrementar_y_enviar"
+        android:textColor="#050505"
+        android:textSize="18sp"
+        android:fontFamily="@font/roboto_mono_bold"
+        android:background="@drawable/button_futurista"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
